@@ -76,7 +76,7 @@ docker compose down
 ## Project Structure (Next.js single-folder source of truth)
 
 ```
-Finser13/ (this directory)
+Finser/ (this directory)
 ├── public/
 │   ├── images/finser-hero.svg
 │   ├── icons/finser-mark.svg
