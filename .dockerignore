@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.github
+.env
+.env.local
+.env.*.local
+playwright-report
+test-results
+coverage
+docs
+tests
+*.log
+.DS_Store
